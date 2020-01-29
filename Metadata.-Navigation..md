@@ -25,8 +25,7 @@ The View Json object consists of the following fields:
 </table>
 
 
-
-```
+```json
 {
   "_comment": "Other screen metadata goes above",
   "navigation": {
