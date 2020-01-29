@@ -10,31 +10,31 @@ Navigation metadata consists of two objects - View and Group
 The View Json object consists of the following fields:
 
 <table>
-<thead>
-<tr>
-<th>Name</th>
-<th>JSON Type</th>
-<th>Required</th>
-<th>Default value</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>viewName</td>
-<td>String</td>
-<td>yes</td>
-<td></td>
-<td>Unique name of view refers to the name of view.json file. Title of view in navigation tabs specified in “title” field in view.json file.</td>
-</tr>
-<tr>
-<td>hidden</td>
-<td>boolean</td>
-<td>no</td>
-<td>false</td>
-<td>Indicates that the view is not showed in navigation tabs. Hidden views accessible via drilldown</td>
-</tr>
-</tbody>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>JSON Type</th>
+            <th>Required</th>
+            <th>Default value</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>viewName</td>
+            <td>String</td>
+            <td>yes</td>
+            <td></td>
+            <td>Unique name of view refers to the name of view.json file. Title of view in navigation tabs specified in “title” field in view.json file.</td>
+        </tr>
+        <tr>
+            <td>hidden</td>
+            <td>boolean</td>
+            <td>no</td>
+            <td>false</td>
+            <td>Indicates that the view is not showed in navigation tabs. Hidden views accessible via drilldown</td>
+        </tr>
+    </tbody>
 </table>
 
 
