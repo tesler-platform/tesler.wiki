@@ -1,1 +1,1 @@
-# Welcome to the official Telegram Desktop wiki
+# Welcome to the official Tesler wiki
