@@ -83,6 +83,8 @@ Group Json object consists of the following fields:
 </table>
 
 
+The navigation structure shown above will be presented in a json file as follows:
+
 ```
 {
   "_comment": "Other screen metadata goes above",
