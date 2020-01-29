@@ -21,11 +21,15 @@ The View Json object consists of the following fields:
 <td>baz</td>
 <td>bim</td>
 </tr>
+<tr>
+<td>baz</td>
+<td>bim</td>
+</tr>
 </tbody>
 </table>
 
 
-```json
+```
 {
   "_comment": "Other screen metadata goes above",
   "navigation": {
