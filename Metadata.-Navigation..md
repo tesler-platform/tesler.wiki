@@ -82,6 +82,10 @@ Group Json object consists of the following fields:
     </tbody>
 </table>
 
+Rules:
+1) A group must have 2 or more children (both group and view)
+2) Header (menu) block is a group, but can have only 1 children
+
 
 The navigation structure shown above will be presented in a json file as follows:
 
@@ -132,7 +136,14 @@ The navigation structure shown above will be presented in a json file as follows
   }
 ```
 
-Rules:
-1) A group must have 2 or more children (both group and view)
-2) Header (menu) block is a group, but can have only 1 children
+Bad Cases:
+1) A group without children
+2) A group with one children.
+
+
+If group does not specify defaultView field, clicking a group opens the first view, which is found using the breadth-first search algorithm. 
+
+The first level of navigation tab is presented in the application header.
+In order to navigate the lower levels of navigation, it is possible to display special navigation tab widgets
+
 
