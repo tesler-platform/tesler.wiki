@@ -86,6 +86,7 @@ Rules:
 1) A group must have 2 or more children (both group and view)
 2) Header (menu) block is a group, but can have only 1 children
 
+![0](https://user-images.githubusercontent.com/11893831/73404884-a32fc080-4303-11ea-90fa-d37dbf70d8c0.png)
 
 The navigation structure shown above will be presented in a json file as follows:
 
@@ -140,10 +141,13 @@ Bad Cases:
 1) A group without children
 2) A group with one children.
 
+![1](https://user-images.githubusercontent.com/11893831/73404895-a7f47480-4303-11ea-9349-79823bac94ea.png)
 
 If group does not specify defaultView field, clicking a group opens the first view, which is found using the breadth-first search algorithm. 
+
+![2](https://user-images.githubusercontent.com/11893831/73404897-aa56ce80-4303-11ea-8e0e-0cf3929635d0.png)
 
 The first level of navigation tab is presented in the application header.
 In order to navigate the lower levels of navigation, it is possible to display special navigation tab widgets
 
-
+![3](https://user-images.githubusercontent.com/11893831/73404899-ab87fb80-4303-11ea-9152-5bd23a5f5874.png)
