@@ -9,8 +9,9 @@
 ## On the frontend: https://github.com/tesler-platform/tesler-ui/pull/40
 * The contract was changed according to the changes on the back. It is assumed that in the client ui application, you need to rewrite the menu display functions according to the new contract.
 
+# Support for 2 or more entityManagerFactory in one application. 
 
-# Support for 2 or more entityManagerFactory in one application. On the back https://github.com/tesler-platform/tesler/pull/23
+## On the back https://github.com/tesler-platform/tesler/pull/23
 * Fixed a typo in the package name io.tesler.model.core.conveter. Check usage in your code.
 * Removed the explicit link to User in BaseEntity. Replaced by Long, it is necessary to correct in the client application where getters and setters for this field are explicitly used
 * Also removed the tie for User and Department in other entities (Responsibilities, FieldComment, ViewLayout). Check usage.
