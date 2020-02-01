@@ -14,8 +14,8 @@
 ## On the back https://github.com/tesler-platform/tesler/pull/23
 * Fixed a typo in the package name io.tesler.model.core.conveter. Check usage in your code.
 * Removed the explicit link to User in BaseEntity. Replaced by Long, it is necessary to correct in the client application where getters and setters for this field are explicitly used
-* Also removed the tie for User and Department in other entities (**Responsibilities**, **FieldComment**, **ViewLayout**). Check usage.
+* Removed the tie for User and Department in other entities (**Responsibilities**, **FieldComment**, **ViewLayout**). Check usage.
 * Marked some of the JpaDao methods as Deprecated. Check usage.
 * Moved the woAutoFlush method from jpaDao to TransactionService.
 * Added the name of the beans to PersistenceJPAConfig.
-* In terms of the methods that operate on the transaction, I replaced the injection of one EntityManager with a collection. It should not break functionality when working with one EntityManager, but it is better to check.
+* In terms of the methods that operate on the transaction, replaced the injection of one EntityManager with a collection. It should not break functionality when working with one EntityManager, but it is better to check.
