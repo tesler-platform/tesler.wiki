@@ -6,7 +6,7 @@ Screen is a navigation container that contains view elements.
 
 Screen metadata stored on screen.json file.
 
-Example of screen.json file
+## Example of screen.json file
 
 ```
 {
