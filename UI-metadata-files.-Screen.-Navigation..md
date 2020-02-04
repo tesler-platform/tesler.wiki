@@ -1,4 +1,4 @@
-# Navigation in Tesler.
+# Navigation on Screen.
 
 The navigation metadata life cycle is as follows:
 
