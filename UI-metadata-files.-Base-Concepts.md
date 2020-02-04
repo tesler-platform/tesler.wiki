@@ -20,10 +20,9 @@ All migrations provides following properties:
 
 the structure of .json files is described on the following wiki pages:
 * Screen - https://github.com/tesler-platform/tesler/wiki/UI-metadata-files.-Screen.
-* View - in progress
+* View - https://github.com/tesler-platform/tesler/wiki/UI-metadata-files.-View
 * Widget - in progress
 
 # REST controllers
 
 When application starts, user can receive metadata from a Spring REST controller called io.tesler.core.controller.LoginController.
-
