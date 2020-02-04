@@ -38,4 +38,4 @@ this document contain following fields:
 * title - Name of screen in navigation menu. Part of interface, that user can see.
 * primaryViewName - Name of view that opens when user click on screen in navigation bar.
 * primaryViews - if user don't have permission to open view in primaryViewName field (for example because it does not specify in responsibilities), you can specify array of views in this field. The first view available to the user will be chosen.
-* navigation - List of views and group of views with a tree structure. Determines how the user menu will look like. See https://github.com/tesler-platform/tesler/wiki/Metadata.-Navigation.
+* navigation - List of views and group of views with a tree structure. Determines how the user menu will look like. See https://github.com/tesler-platform/tesler/wiki/Metadata.-Navigation
