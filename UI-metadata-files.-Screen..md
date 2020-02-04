@@ -26,7 +26,7 @@ Screen metadata stored on screen.json file.
         ]
       }, {
 	     "_comment": "other navigation elements here"
-	  }
+      }
     ]
   }
 }
