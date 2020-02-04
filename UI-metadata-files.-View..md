@@ -1,6 +1,6 @@
 # View
 
-View is UI component that binds to 
+View is UI component that binds to URL and displayed single application page.
 
 ![image](https://user-images.githubusercontent.com/11893831/73737065-f1edb800-4752-11ea-9b93-3984c3e4a4b7.png)
 
