@@ -2,7 +2,7 @@
 
 # Liquibase migrations
 
-Tesler profides custom liquibase migrations defined in package \tesler\tesler-liquibase\src\main\java\liquibase\ext\tesler\ui\load
+Tesler profides custom liquibase migrations defined in package `\tesler\tesler-liquibase\src\main\java\liquibase\ext\tesler\ui\load`
 This migrations allows to load ui components (such as screen, view, or widget) into database in form of .json files.
 
 * Widget migration called **tesler:widgetload**
