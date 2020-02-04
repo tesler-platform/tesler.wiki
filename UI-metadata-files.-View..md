@@ -33,6 +33,6 @@ this document contain following fields:
 * template - view template, which is defined on UI side. Responsible for the format, how widgets will be displayed.
 * url - path of view in URL in following format: `/screen/screen_namge/view/view_name`
 * widgets - array of widgets, that displayed on current view:
-** widgetName - Unique name of Widget, must match with widget.json file name (i.e. example.widget.json)
-** position - position of current widget in view template. 
-** gridWidth - if template supports 
+    * widgetName - Unique name of Widget, must match with widget.json file name (i.e. example.widget.json)
+    * position - position of current widget in view template. 
+    * gridWidth - if template supports 
