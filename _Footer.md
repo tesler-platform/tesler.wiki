@@ -13,7 +13,7 @@ During local development one can now determine widget name (and other technical 
 During local development one can now change meta files in IDE and view changes in browser in a few seconds without app restart/rebuild. It is recommended to be used only with local db.
 
 ### Tester-starter-parent
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+![Alt Text](https://media.giphy.com/media/LD21C2MdCqjDZjESy9/giphy.gif)
 
 We introduce tester-starter-parent. Its parent is spring-boot-starter-parent, so you get all benefits of spring-boot-starter-parent now.
 
