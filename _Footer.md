@@ -1,4 +1,4 @@
-# What’s New in IntelliJ Tesler 3.0.0
+# What’s New in Tesler 3.0.0
 
 ## Key updates
 
