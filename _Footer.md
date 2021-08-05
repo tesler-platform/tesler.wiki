@@ -26,9 +26,13 @@ Enums are now supported as first class citizens in Tesler. One should consider e
 
 _We now recommend you to use LOVs only if you are absolutly sure, that you will need the ability to change dictionary directly in production. Always use enums now, if your java business logic uses dictionary (e.g. you cannot change dictionary in production - it will break your logic). In all other cases we suggest you to use enums too_
 
+
+
 ### Springboot 2.5.1
 
-We upgrated springboot to 2.5.1
+We -do not want to be legacy- upgrated springboot to 2.5.1. 
 
 ### Other changes
 See change log (TODO>>add link)
+
+***
