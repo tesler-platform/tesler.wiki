@@ -28,12 +28,14 @@ _We now recommend you to use LOVs only if you are absolutly sure, that you will 
 
 ### Archetype simple start
 ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
 Just generate project from archetype and run 3 commands from readme.md. That is all. App is ready! 
 
 _We included docker-compose file with all needed infrustructure (keycloack, postgress). So you do not need to pre-install or configure anything now-_ 
 
 ### Archetype and your favorite IDE
 ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif) 
+
 We refactored archetype to support rebuild and start backend directly with IDE
 
 _Previously we suggested to build and start app during local development with maven. But for most cases it is much fuster to build/start app with IDE (for example IntellJ IDEA "knows" what files developer has changed and can incrementally recompile only them. That is extreemly faster in huge projects)_
