@@ -34,7 +34,7 @@ Just generate project from archetype and run 3 commands from readme.md. That is 
 _We included docker-compose file with all needed infrustructure (keycloack, postgress). So you do not need to pre-install or configure anything now-_ 
 
 ### Archetype and your favorite IDE
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif) 
+![Alt Text](https://media.giphy.com/media/wkiyiF3CsOQDSkkO6V/giphy.gif) 
 
 We refactored archetype to support rebuild and start backend directly with IDE
 
