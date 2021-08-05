@@ -3,7 +3,7 @@
 ## Key updates
 
 ### Debug mode
-![Alt Text](https://media.giphy.com/media/We1o3YlfT5vZOV1heC/giphy.gif)
+![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
 
 During local development one can now determine widget name (and other technical meta identifiers) with a few clicks. Determine wigdet you see on the screen and find it in your ide in a few seconds
 
