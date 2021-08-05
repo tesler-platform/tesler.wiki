@@ -17,7 +17,7 @@ During local development one can now change meta files in IDE and view changes i
 
 We introduce tester-starter-parent. Its parent is spring-boot-starter-parent, so you get all benefits of spring-boot-starter-parent now.
 
-_When one generates project with https://start.spring.io/ , then spring-boot-starter-parent is used to ease dependency management. Lots of libreries are already tested and we've got their compatile versions listed in spring-boot-starter-parent. No jar hell problems, easy upgrade to new spring version and so on._ 
+_When one generates project with https://start.spring.io/ , then spring-boot-starter-parent is used to ease dependency management. Lots of libreries are already tested and we've got their compatible versions listed in spring-boot-starter-parent. No jar hell problems, easy upgrade to new spring version and so on._ 
 
 ### Enums
 ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
