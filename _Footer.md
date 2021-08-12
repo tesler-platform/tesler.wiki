@@ -7,7 +7,7 @@
 
 During local development one can now determine widget name (and other technical meta identifiers) with a few clicks. Determine wigdet you see on the screen and find it in your ide in a few seconds
 
-### Hot-reload meta
+### Hot-reload meta ([video](https://youtu.be/wI6otR_BV8s))
 ![Alt Text](https://media.giphy.com/media/4AUgQkFbLYMBfbjvvL/giphy.gif)
 
 During local development one can now change meta files in IDE and view changes in browser in a few seconds without app restart/rebuild. It is recommended to be used only with local db.
