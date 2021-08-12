@@ -20,7 +20,7 @@ We introduce tester-starter-parent. Its parent is spring-boot-starter-parent, so
 _When one generates project with https://start.spring.io/ , then spring-boot-starter-parent is used to ease dependency management. Lots of libreries are already tested and we've got their compatible versions listed in spring-boot-starter-parent. No jar hell problems, easy upgrade to new spring version and so on._ 
 
 ### Enums
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+![Alt Text](https://media.giphy.com/media/hiIqP3NBWHTE7RahBq/giphy.gif)
 
 Enums are now first class citizens in Tesler. One should consider enums as a strongly typed alternative to LOV's. What does "strongly typed" mean for developer? Compiler now helps you to make less mistakes, IDE helps you with autocompletion and highlighting problems before compilation, no liquibase/csv changes needed to add/edit enum, and so on and so on.
 
