@@ -27,8 +27,7 @@ Enums are now first class citizens in Tesler. One should consider enums as a str
 _We now recommend you to use LOVs only if you are absolutely sure, that you will need the ability to change dictionary directly in production. Always use enums now, if your java business logic uses dictionary (e.g. you cannot change dictionary in production - it will break your logic). In all other cases we suggest you to use enums too_
 
 ### Archetype simple start
-Just generate project from archetype 
-
+Generate project from archetype:
 `mvn archetype:generate -DarchetypeGroupId='io.tesler' -DarchetypeArtifactId='tesler-simple-archetype' -DarchetypeVersion='3.0.2' -DgroupId='groupId1' -DartifactId='artifactId1' -Dversion='1.0.0'` 
 
 Then run 3 commands from readme.md. That is all. App is ready! 
