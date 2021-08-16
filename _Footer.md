@@ -32,7 +32,7 @@ Generate project from archetype:
 
 Then run 3 commands from readme.md. That is all. App is ready! 
 
-_We included docker-compose file with all needed infrustructure (keycloack, postgress). So you do not need to pre-install or configure anything now-_ 
+_We included docker-compose file with all needed infrustructure (keycloack, postgress). So you do not need to pre-install or configure anything now_ 
 
 ### Archetype and your favorite IDE ([video](https://youtu.be/Ti5_JMxzKu8))
 ![Alt Text](https://media.giphy.com/media/daQ3uSfUfaYw4Lb4mD/giphy.gif) 
