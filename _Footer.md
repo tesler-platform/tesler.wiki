@@ -22,9 +22,9 @@ _When one generates project with https://start.spring.io/ , then spring-boot-sta
 ### Enums ([video](https://www.youtube.com/watch?v=X9ho71R-E2A))
 ![Alt Text](https://media.giphy.com/media/hiIqP3NBWHTE7RahBq/giphy.gif)
 
-Enums are now first-class citizens in Tesler. One should consider enums as a strongly typed alternative to LOV's. What does "strongly typed" mean for developers? The compiler now helps you to make fewer mistakes, IDE helps you with autocompletion and highlighting problems before compilation, no liquibase/csv changes needed to add/edit enum, and so on and so on.
+Enums are now first-class citizens in Tesler. One should consider enums as a strongly typed alternative to LOV's. What does "strongly typed" mean for developers? The compiler now helps you to make fewer mistakes. IDE helps you with autocompletion and highlighting problems before compilation. No liquibase/csv changes are needed to add/edit enum, and so on and so on.
 
-_We now recommend you to use LOVs only if you are absolutely sure, that you will need the ability to change dictionaries directly in production. Always use enums now, if your java business logic uses some dictionary (e.g. you cannot change dictionary in production - it will break your logic). In all other cases, we suggest you to use enums too_
+_We now recommend you to use LOVs only if you are absolutely sure, that you will need the ability to change dictionaries directly in production. Always use enums now, if your java business logic uses some dictionary (e.g. you cannot change dictionary in production, because this will break your logic). In all other cases, we suggest you to use enums too_
 
 ### Archetype simple start
 Generate project from archetype:
