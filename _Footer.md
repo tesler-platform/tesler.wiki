@@ -29,7 +29,7 @@ _We now recommend you to use LOVs only if you are absolutely sure, that you will
 ### Archetype simple start
 ![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 
-Just generate project from archetype and run 3 commands from readme.md. That is all. App is ready! 
+Just generate project from archetype `mvn archetype:generate -DarchetypeGroupId='io.tesler' -DarchetypeArtifactId='tesler-simple-archetype' -DarchetypeVersion='3.0.2' -DgroupId='groupId1' -DartifactId='artifactId1' -Dversion='1.0.0'` and run 3 commands from readme.md. That is all. App is ready! 
 
 _We included docker-compose file with all needed infrustructure (keycloack, postgress). So you do not need to pre-install or configure anything now-_ 
 
