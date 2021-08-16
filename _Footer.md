@@ -18,10 +18,10 @@ During local development, one can now change metafiles in IDE and view changes i
 We introduce tester-starter-parent 
 ```
 <parent>
-        <groupId>io.tesler</groupId>
-        <artifactId>tesler-starter-parent</artifactId>
-        <version>3.0.2</version>
-    </parent>
+  <groupId>io.tesler</groupId>
+  <artifactId>tesler-starter-parent</artifactId>
+  <version>3.0.2</version>
+</parent>
 ```
 
  Its parent is spring-boot-starter-parent, so you get all benefits of spring-boot-starter-parent now.
