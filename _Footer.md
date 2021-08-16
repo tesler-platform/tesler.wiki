@@ -47,6 +47,6 @@ _Previously we suggested to build and start app during local development with ma
 We ~~do not want to be legacy~~ upgrated springboot to 2.5.1. 
 
 ### Other changes
-See change log (TODO>>add link)
+See [CHANGELOG](https://github.com/tesler-platform/tesler/blob/master/CHANGELOG.md)
 
 ***
