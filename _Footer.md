@@ -15,7 +15,14 @@ During local development, one can now change metafiles in IDE and view changes i
 ### Tester-starter-parent
 ![Alt Text](https://media.giphy.com/media/LD21C2MdCqjDZjESy9/giphy.gif)
 
-We introduce tester-starter-parent. Its parent is spring-boot-starter-parent, so you get all benefits of spring-boot-starter-parent now.
+We introduce tester-starter-parent 
+`<parent>
+        <groupId>io.tesler</groupId>
+        <artifactId>tesler-starter-parent</artifactId>
+        <version>3.0.2</version>
+    </parent>`
+
+ Its parent is spring-boot-starter-parent, so you get all benefits of spring-boot-starter-parent now.
 
 _When one generates project with https://start.spring.io/ , then spring-boot-starter-parent is used to ease dependency management. Lots of libraries are already tested and we've got their compatible versions listed in spring-boot-starter-parent. No jar hell problems, easy upgrade to new spring version, and so on._ 
 
@@ -24,7 +31,7 @@ _When one generates project with https://start.spring.io/ , then spring-boot-sta
 
 Enums are now first-class citizens in Tesler. One should consider enums as a strongly typed alternative to LOV's. What does "strongly typed" mean for developers? The compiler now helps you to make fewer mistakes. IDE helps you with autocompletion and highlighting problems before compilation. No liquibase/csv changes are needed to add/edit enum, and so on and so on.
 
-_We now recommend you to use LOVs only if you are absolutely sure, that you will need the ability to change dictionaries directly in production. Always use enums now, if your java business logic uses some dictionary (e.g. you cannot change dictionary in production, because this will break your logic). In all other cases, we suggest you to use enums too_
+_We now recommend you to use LOVs only if you are absolutely sure, that you will need the ability to change dictionaries directly in production. Always use enums now, if your java business logic uses some dictionary (e.g. you cannot change dictionary in production, because this will break your logic). In all other cases, we suggest you use enums too_
 
 ### Archetype simple start
 Generate project from archetype:
@@ -32,7 +39,7 @@ Generate project from archetype:
 
 Then run 3 commands from readme.md. That is all. The app is ready! 
 
-_We included docker-compose file with all needed infrastructure (keycloak, Postgres). So you do not need to pre-install or configure anything now_ 
+_We included a docker-compose file with all needed infrastructure (keycloak, Postgres). So you do not need to pre-install or configure anything now_ 
 
 ### Archetype and your favorite IDE ([video](https://youtu.be/Ti5_JMxzKu8))
 ![Alt Text](https://media.giphy.com/media/daQ3uSfUfaYw4Lb4mD/giphy.gif) 
