@@ -2,29 +2,28 @@
 
 ## Key updates
 
-### (Draft) simplified views to roles mapping ([video](https://youtu.be/bzsUp7qs9-M))
-![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+### (Draft) simplified views to roles mapping 
 
 Previously you needed to fill the responsibilities table with liquibase. It was a rather complicated RESPONSIBILITIES.sql file.
 Now we introduce tesler.meta.view-allowed-roles-enabled = true property, that switch tesler to auto-loading data in responsibilities table based on new "rolesAllowed": [] tag in .view.json file.
 
-### Simplified demo project structure ([video](https://youtu.be/bzsUp7qs9-M))
-![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+### commonScreens.json
+
+Now commonScreens.json can be deleted from your project if you do not use it. Fill free to make your codebase cleaner =)
+
+### Simplified demo project structure 
 
 We introduce a simplified "classic" project structure in our demo
 
-### Spring data jpa repository in demo ([video](https://youtu.be/bzsUp7qs9-M))
-![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+### Spring data jpa repository in demo 
 
 We provided an example of using "spring data jpa" repository instead of tesler baseDao/jpaDao
 
-### Simplified tesler data model ([video](https://youtu.be/bzsUp7qs9-M))
-![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+### Simplified tesler data model
 
 Total number of db tables in tesler decreased by 50%!
 
-### Tesler archetype replaced with tesler-demo ([video](https://youtu.be/bzsUp7qs9-M))
-![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+### Tesler archetype replaced with tesler-demo 
 
 In this release we temporarily replace tesler archetype with tesler-demo. In future releases tesler-demo is going to be converted back to tesler archetype
 
