@@ -20,7 +20,13 @@ We provided an example of using "spring data jpa" repository instead of tesler b
 
 ### Simplified tesler data model ([video](https://youtu.be/bzsUp7qs9-M))
 ![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+
 Total number of db tables in tesler decreased by 50%!
+
+### Tesler archetype replaced with tesler-demo ([video](https://youtu.be/bzsUp7qs9-M))
+![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+
+In this release we temporarily replace tesler archetype with tesler-demo. In future releases tesler-demo is going to be converted back to tesler archetype
 
 ### Other changes
 See [CHANGELOG](https://github.com/tesler-platform/tesler/blob/master/CHANGELOG.md)
