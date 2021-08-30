@@ -10,11 +10,13 @@ Now we introduce tesler.meta.view-allowed-roles-enabled = true property, that sw
 
 ### simplified demo project structure ([video](https://youtu.be/bzsUp7qs9-M))
 ![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
-We introduce simplified "classic" project structure in our demo
+
+We introduce a simplified "classic" project structure in our demo
 
 ### spring data jpa repository in demo ([video](https://youtu.be/bzsUp7qs9-M))
 ![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
-We provided example of using "spring data jpa" repository instead of tesler baseDao/jpaDao
+
+We provided an example of using "spring data jpa" repository instead of tesler baseDao/jpaDao
 
 ### simplified tesler data model ([video](https://youtu.be/bzsUp7qs9-M))
 ![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
