@@ -8,17 +8,17 @@
 Previously you needed to fill the responsibilities table with liquibase. It was a rather complicated RESPONSIBILITIES.sql file.
 Now we introduce tesler.meta.view-allowed-roles-enabled = true property, that switch tesler to auto-loading data in responsibilities table based on new "rolesAllowed": [] tag in .view.json file.
 
-### simplified demo project structure ([video](https://youtu.be/bzsUp7qs9-M))
+### Simplified demo project structure ([video](https://youtu.be/bzsUp7qs9-M))
 ![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
 
 We introduce a simplified "classic" project structure in our demo
 
-### spring data jpa repository in demo ([video](https://youtu.be/bzsUp7qs9-M))
+### Spring data jpa repository in demo ([video](https://youtu.be/bzsUp7qs9-M))
 ![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
 
 We provided an example of using "spring data jpa" repository instead of tesler baseDao/jpaDao
 
-### simplified tesler data model ([video](https://youtu.be/bzsUp7qs9-M))
+### Simplified tesler data model ([video](https://youtu.be/bzsUp7qs9-M))
 ![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
 Total number of db tables in tesler decreased by 50%!
 
