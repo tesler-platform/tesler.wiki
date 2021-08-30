@@ -1,3 +1,28 @@
+# What’s New in Tesler 3.0.3
+
+## Key updates
+
+### (Draft) simplified views to roles mapping ([video](https://youtu.be/bzsUp7qs9-M))
+![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+
+Previously you needed to fill the responsibilities table with liquibase. It was a rather complicated RESPONSIBILITIES.sql file.
+Now we introduce tesler.meta.view-allowed-roles-enabled = true property, that switch tesler to auto-loading data in responsibilities table based on new "rolesAllowed": [] tag in .view.json file.
+
+### simplified demo project structure ([video](https://youtu.be/bzsUp7qs9-M))
+![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+We introduce simplified "classic" project structure in our demo
+
+### spring data jpa repository in demo ([video](https://youtu.be/bzsUp7qs9-M))
+![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+We provided example of using "spring data jpa" repository instead of tesler baseDao/jpaDao
+
+### simplified tesler data model ([video](https://youtu.be/bzsUp7qs9-M))
+![Alt Text](https://media.giphy.com/media/dtoGFqyJbNpVrt6wK1/giphy.gif)
+Total number of db tables in tesler decreased by 50%!
+
+### Other changes
+See [CHANGELOG](https://github.com/tesler-platform/tesler/blob/master/CHANGELOG.md)
+
 # What’s New in Tesler 3.0.0-3.0.2
 
 ## Key updates
