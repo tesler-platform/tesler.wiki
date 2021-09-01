@@ -2,7 +2,7 @@
 
 ## Key updates
 
-### (Draft) simplified views to roles mapping [video](https://youtu.be/AG3TiJnOj9I))
+### (Draft) simplified views to roles mapping ([video](https://youtu.be/AG3TiJnOj9I))
 ![Alt Text](https://media.giphy.com/media/r69hQGhk3bsotMKjkk/giphy.gif?cid=790b76111961f9c484479c82876061e22ec60015d4238d34&rid=giphy.gif&ct=g)
 
 Previously you needed to fill the responsibilities table with liquibase. It was a rather complicated RESPONSIBILITIES.sql file.
