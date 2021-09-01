@@ -2,8 +2,7 @@
 
 ## Key updates
 
-### (Draft) simplified views to roles mapping ([video](https://www.youtube.com/watch?v=Dyw8yCQOW8w))
-![Alt Text](https://media.giphy.com/media/oOvJL90nZ2kwA1F7iA/giphy.gif?cid=790b7611a5e8afa59309cdd8900a7f2d003e053b43fc38f8&rid=giphy.gif&ct=g)
+### (Draft) simplified views to roles mapping 
 
 Previously you needed to fill the responsibilities table with liquibase. It was a rather complicated RESPONSIBILITIES.sql file.
 Now we introduce tesler.meta.view-allowed-roles-enabled = true property, that switch tesler to auto-loading data in responsibilities table based on new "rolesAllowed": [] tag in .view.json file.
@@ -12,9 +11,10 @@ Now we introduce tesler.meta.view-allowed-roles-enabled = true property, that sw
 
 Now commonScreens.json can be deleted from your project if you do not use it. Fill free to make your codebase cleaner =)
 
-### Simplified demo project structure 
+### Simplified demo project structure ([video](https://www.youtube.com/watch?v=Dyw8yCQOW8w))
+![Alt Text](https://media.giphy.com/media/oOvJL90nZ2kwA1F7iA/giphy.gif?cid=790b7611a5e8afa59309cdd8900a7f2d003e053b43fc38f8&rid=giphy.gif&ct=g)
 
-We introduce a simplified "classic" project structure in our demo
+We introduce a simplified "classic" project structure in our demo [source code](https://github.com/tesler-platform/tesler-demo/tree/main)
 
 ### Spring data jpa repository in demo 
 
