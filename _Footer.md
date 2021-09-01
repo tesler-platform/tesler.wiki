@@ -6,7 +6,7 @@
 ![Alt Text](https://media.giphy.com/media/r69hQGhk3bsotMKjkk/giphy.gif?cid=790b76111961f9c484479c82876061e22ec60015d4238d34&rid=giphy.gif&ct=g)
 
 Previously you needed to fill the responsibilities table with liquibase. It was a rather complicated RESPONSIBILITIES.sql file.
-Now we introduce tesler.meta.view-allowed-roles-enabled = true property, that switch tesler to auto-loading data in responsibilities table based on new "rolesAllowed": [] tag in .view.json file.
+Now we introduce tesler.meta.view-allowed-roles-enabled = true property, that switch tesler to auto-loading data in responsibilities table based on new "rolesAllowed": [] tag in .view.json file. [source code](https://github.com/tesler-platform/tesler-demo/tree/main)
 
 ### commonScreens.json
 
