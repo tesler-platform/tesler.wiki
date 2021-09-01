@@ -16,7 +16,8 @@ Now commonScreens.json can be deleted from your project if you do not use it. Fi
 
 We introduce a simplified "classic" project structure in our demo [source code](https://github.com/tesler-platform/tesler-demo/tree/main)
 
-### Spring data jpa repository in demo 
+### Spring data jpa repository in demo Tesler, Spring Data Jpa ([video](https://youtu.be/56clsbAaEcE))
+![Alt Text](https://media.giphy.com/media/83PuTZbIbFhMdeTIbB/giphy.gif?cid=790b761121be311c9219d29343e340f8494e74c0c96bfa4a&rid=giphy.gif&ct=g)
 
 We provided an example of using "spring data jpa" repository instead of tesler baseDao/jpaDao
 
