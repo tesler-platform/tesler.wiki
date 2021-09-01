@@ -27,7 +27,7 @@ Total number of db tables in tesler decreased by 50%!
 
 ### Tesler archetype replaced with tesler-demo 
 
-In this release we temporarily replace tesler archetype with tesler-demo. In future releases tesler-demo is going to be converted back to tesler archetype
+In this release we temporarily replace tesler archetype with tesler-demo. In future releases tesler-demo is going to be converted back to tesler archetype [source code](https://github.com/tesler-platform/tesler-demo/tree/main)
 
 ### Other changes
 See [CHANGELOG](https://github.com/tesler-platform/tesler/blob/master/CHANGELOG.md)
