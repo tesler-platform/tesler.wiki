@@ -1,5 +1,4 @@
 # We introduce [Tesler Helper 1.0](https://plugins.jetbrains.com/plugin/19523-tesler-helper) plugin for IntelliJ Idea!
- Tesler plugin 
 ## Navigation, autocompletion
 
 ### .widget.json bc glutter icon, autocomplete, inspection, navigation to java code and quick-fix
