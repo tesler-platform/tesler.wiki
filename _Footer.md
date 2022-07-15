@@ -1,6 +1,5 @@
 # We introduce [Tesler Helper 1.0](https://plugins.jetbrains.com/plugin/19523-tesler-helper) plugin for IntelliJ Idea!
  Tesler plugin 
-## Key updates
 ## Navigation, autocompletion
 
 ### .widget.json bc glutter icon, autocomplete, inspection, navigation to java code and quick-fix
@@ -12,11 +11,9 @@
 ### dto fields glutter icon navigation to usages in .widget.json files
 ![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_84c2d50b-02a1-498d-8f5c-fa6bc78c80df)
 ### .widget.json ctl-click on name for navigation to usages in .view.json files
-
 ![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_59dd3f31-b1a9-49d7-8166-55e2b7150342)
 ### .view.json glutter icon or ctl-click on wigdetName navigation to usages in widget.json files
 ![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_d92fa9d4-df6b-4a37-89a0-bf4ef90ba4b9)
-
 ### .screen.json glutter icon or ctl-click on viewName navigation to usages in view.json files
 ![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_a77e23ee-e31d-415e-806d-1891588639a5)
 
