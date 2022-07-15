@@ -4,39 +4,39 @@
 ### .widget.json bc glutter icon, autocomplete, inspection, navigation to java code and quick-fix
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_ce8b177c-1ae1-47bf-a102-cf8157348e67" height="300"></img>
 ### .widget.json fields key glutter icon, autocomplete, inspection, navigation to java dto and quick-fix
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_79923999-c7af-4fa6-a235-3a4294dbde2c)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_79923999-c7af-4fa6-a235-3a4294dbde2c" height="300"></img>
 ### bc enum  glutter icon or ctl-click navigation to usages in .widget.json files
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_5a2b86b5-52c8-43b4-ae61-0b3f9bb3b79c)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_5a2b86b5-52c8-43b4-ae61-0b3f9bb3b79c" height="300"></img>
 ### dto fields glutter icon navigation to usages in .widget.json files
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_84c2d50b-02a1-498d-8f5c-fa6bc78c80df)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_84c2d50b-02a1-498d-8f5c-fa6bc78c80df" height="300"></img>
 ### .widget.json ctl-click on name for navigation to usages in .view.json files
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_59dd3f31-b1a9-49d7-8166-55e2b7150342)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_59dd3f31-b1a9-49d7-8166-55e2b7150342" height="300"></img>
 ### .view.json glutter icon or ctl-click on wigdetName navigation to usages in widget.json files
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_d92fa9d4-df6b-4a37-89a0-bf4ef90ba4b9)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_d92fa9d4-df6b-4a37-89a0-bf4ef90ba4b9" height="300"></img>
 ### .screen.json glutter icon or ctl-click on viewName navigation to usages in view.json files
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_a77e23ee-e31d-415e-806d-1891588639a5)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_a77e23ee-e31d-415e-806d-1891588639a5" height="300"></img>
 
 ## Additional inspections
 ### .widget.json inspection for case, when non-hidden filed is added in fields tag, but not added to layout. quick-fix - auto add to layout
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_372d7f69-80df-45cb-9cd0-d8fde87ea8d5)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_372d7f69-80df-45cb-9cd0-d8fde87ea8d5" height="300"></img>
 ### .widget.json inspection for case, when name tag + '.widget.json' and widget file name are not equal. Quick-fix - rename file
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_15ad6a7f-4ac0-4df1-a1d2-367d9c4e7617)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_15ad6a7f-4ac0-4df1-a1d2-367d9c4e7617" height="300"></img>
 ### .view.json inspection for case, when name tag + '.view.json' and view file name are not equal. Quick-fix - rename file
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_f0bd2548-fc2c-4815-b6b8-354d84e6b2ee)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_f0bd2548-fc2c-4815-b6b8-354d84e6b2ee" height="300"></img>
 ### .screen.json inspection for case, when name tag + '.screen.json' and screen file name are not equal. Quick-fix - rename file
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_e5cbd5bd-1b6b-448c-8036-bbe4b7e62419)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_e5cbd5bd-1b6b-448c-8036-bbe4b7e62419" height="300"></img>
 
 ## Picklist
 ### .widget.json field of type "pickList" support - popupbc autocomplection, navigation, inspection and quick-fix 
-![Alt Text](!(https://user-images.githubusercontent.com/22010556/179177817-1fed392c-1422-4961-bf50-4fed06a5c9ad.png)
+<img src="https://user-images.githubusercontent.com/22010556/179177817-1fed392c-1422-4961-bf50-4fed06a5c9ad.png" height="300"></img>
 ### .widget.json field of type "pickList" support - pickMap left side autocomplection, navigation, inspection and quick-fix 
-![Alt Text](!(https://plugins.jetbrains.com/files/19523/screenshot_24e85092-bd49-4fa6-bc9a-761270208770)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_24e85092-bd49-4fa6-bc9a-761270208770" height="300"></img>
 ### .widget.json field of type "pickList" support - pickMap right side autocomplection, navigation, inspection and quick-fix 
-![Alt Text](!(https://plugins.jetbrains.com/files/19523/screenshot_33b0f578-b371-4d12-9ffa-193c71b3c6c2)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_33b0f578-b371-4d12-9ffa-193c71b3c6c2" height="300"></img>
 ### .widget.json field of type "pickList" support - popupbc glutter icon to navigate to widget of this bc that will be open in UI (e.g. widget on same view as main widget view). 
-![Alt Text](!(https://plugins.jetbrains.com/files/19523/screenshot_6a83c86d-64e8-4fad-bc6f-364ad2a3aa4c)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_6a83c86d-64e8-4fad-bc6f-364ad2a3aa4c" height="300"></img>
 ### .widget.json field of type "pickList" support - inspectin to check if popupbc widget is not added to main widget view
-![Alt Text](!(https://plugins.jetbrains.com/files/19523/screenshot_b59a9751-dfdf-45fa-b827-302f8b4ad7aa)
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_b59a9751-dfdf-45fa-b827-302f8b4ad7aa" height="300"></img>
 
 # What’s New in Tesler 3.0.3
 
