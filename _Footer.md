@@ -27,15 +27,15 @@
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_e5cbd5bd-1b6b-448c-8036-bbe4b7e62419" height="300"></img>
 
 ## Picklist
-### .widget.json field of type "pickList" support - popupbc autocomplection, navigation, inspection and quick-fix 
+### .widget.json field of type "pickList" support - PopupBcName autocomplete, navigation, inspection and quick-fix 
 <img src="https://user-images.githubusercontent.com/22010556/179177817-1fed392c-1422-4961-bf50-4fed06a5c9ad.png" height="300"></img>
-### .widget.json field of type "pickList" support - pickMap left side autocomplection, navigation, inspection and quick-fix 
+### .widget.json field of type "pickList" support - pickMap left side autocomplete, navigation, inspection and quick-fix 
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_24e85092-bd49-4fa6-bc9a-761270208770" height="300"></img>
-### .widget.json field of type "pickList" support - pickMap right side autocomplection, navigation, inspection and quick-fix 
+### .widget.json field of type "pickList" support - pickMap right side autocomplete, navigation, inspection and quick-fix 
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_33b0f578-b371-4d12-9ffa-193c71b3c6c2" height="300"></img>
-### .widget.json field of type "pickList" support - popupbc glutter icon to navigate to widget of this bc that will be open in UI (e.g. widget on same view as main widget view). 
+### .widget.json field of type "pickList" support - PopupBcNameglutter icon to navigate to widget of this bc that will be open in UI (e.g. widget on same view as main widget view). 
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_6a83c86d-64e8-4fad-bc6f-364ad2a3aa4c" height="300"></img>
-### .widget.json field of type "pickList" support - inspectin to check if popupbc widget is not added to main widget view
+### .widget.json field of type "pickList" support - inspectin to check if PopupBcName widget is not added to main widget view
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_b59a9751-dfdf-45fa-b827-302f8b4ad7aa" height="300"></img>
 
 # What’s New in Tesler 3.0.3
