@@ -2,7 +2,7 @@
 ## Navigation, autocompletion
 
 ### .widget.json bc glutter icon, autocomplete, inspection, navigation to java code and quick-fix
-![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_ce8b177c-1ae1-47bf-a102-cf8157348e67 | height=50)
+![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_ce8b177c-1ae1-47bf-a102-cf8157348e67 | width=20)
 ### .widget.json fields key glutter icon, autocomplete, inspection, navigation to java dto and quick-fix
 ![Alt Text](https://plugins.jetbrains.com/files/19523/screenshot_79923999-c7af-4fa6-a235-3a4294dbde2c)
 ### bc enum  glutter icon or ctl-click navigation to usages in .widget.json files
