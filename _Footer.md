@@ -35,7 +35,7 @@
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_33b0f578-b371-4d12-9ffa-193c71b3c6c2" height="300"></img>
 ### .widget.json field of type "pickList" support - PopupBcNameglutter icon to navigate to widget of this bc that will be open in UI (e.g. widget on same view as main widget view). 
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_6a83c86d-64e8-4fad-bc6f-364ad2a3aa4c" height="300"></img>
-### .widget.json field of type "pickList" support - inspectin to check if PopupBcName widget is not added to main widget view
+### .widget.json field of type "pickList" support - inspection to check if PopupBcName widget is not added to main widget view
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_b59a9751-dfdf-45fa-b827-302f8b4ad7aa" height="300"></img>
 
 # What’s New in Tesler 3.0.3
