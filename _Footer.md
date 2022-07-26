@@ -44,25 +44,25 @@
 
 ## Additional inspections
 ### .widget.json inspection for case, when non-hidden filed is added in fields tag, but not added to layout. quick-fix - auto add to layout
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_372d7f69-80df-45cb-9cd0-d8fde87ea8d5" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_372d7f69-80df-45cb-9cd0-d8fde87ea8d5" width="700"></img>
 ### .widget.json inspection for case, when name tag + '.widget.json' and widget file name are not equal. Quick-fix - rename file
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_15ad6a7f-4ac0-4df1-a1d2-367d9c4e7617" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_15ad6a7f-4ac0-4df1-a1d2-367d9c4e7617" width="700"></img>
 ### .view.json inspection for case, when name tag + '.view.json' and view file name are not equal. Quick-fix - rename file
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_f0bd2548-fc2c-4815-b6b8-354d84e6b2ee" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_f0bd2548-fc2c-4815-b6b8-354d84e6b2ee" width="700"></img>
 ### .screen.json inspection for case, when name tag + '.screen.json' and screen file name are not equal. Quick-fix - rename file
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_e5cbd5bd-1b6b-448c-8036-bbe4b7e62419" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_e5cbd5bd-1b6b-448c-8036-bbe4b7e62419" width="700"></img>
 
 ## Picklist
 ### .widget.json field of type "pickList" support - PopupBcName autocomplete, navigation, inspection and quick-fix 
-<img src="https://user-images.githubusercontent.com/22010556/179177817-1fed392c-1422-4961-bf50-4fed06a5c9ad.png" height="300"></img>
+<img src="https://user-images.githubusercontent.com/22010556/179177817-1fed392c-1422-4961-bf50-4fed06a5c9ad.png" width="700"></img>
 ### .widget.json field of type "pickList" support - pickMap left side autocomplete, navigation, inspection and quick-fix 
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_24e85092-bd49-4fa6-bc9a-761270208770" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_24e85092-bd49-4fa6-bc9a-761270208770" width="700"></img>
 ### .widget.json field of type "pickList" support - pickMap right side autocomplete, navigation, inspection and quick-fix 
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_33b0f578-b371-4d12-9ffa-193c71b3c6c2" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_33b0f578-b371-4d12-9ffa-193c71b3c6c2" width="700"></img>
 ### .widget.json field of type "pickList" support - PopupBcNameglutter icon to navigate to widget of this bc that will be open in UI (e.g. widget on same view as main widget view). 
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_6a83c86d-64e8-4fad-bc6f-364ad2a3aa4c" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_6a83c86d-64e8-4fad-bc6f-364ad2a3aa4c" width="700"></img>
 ### .widget.json field of type "pickList" support - inspection to check if PopupBcName widget is not added to main widget view
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_b59a9751-dfdf-45fa-b827-302f8b4ad7aa" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_b59a9751-dfdf-45fa-b827-302f8b4ad7aa" width="700"></img>
 
 # What’s New in Tesler 3.0.3
 
