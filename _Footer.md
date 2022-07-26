@@ -1,3 +1,23 @@
+# What’s New in  [Tesler Helper 1.1](https://plugins.jetbrains.com/plugin/19523-tesler-helper/versions/stable/200130) plugin for IntelliJ Idea
+
+## Key updates
+
+### New view.json inlay widget information 
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_e8a3f68f-73fe-4611-bf0f-fd0a30a2ac1e" height="300"></img>
+### New screen.json inlay view information
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_40194e26-63f8-41bd-ac48-7d93f50f6957" height="300"></img>
+### New sql widget bc , fields autocompletion, glutter icon, inspection and quick-fix
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_ba8d5fe9-7644-4563-bb9b-1e4d62074100" height="300"></img>
+### New inspection: view url correctness
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_64202ec0-41e4-4822-ae1c-993124fdc939" height="300"></img>
+### New inspections: widget layout field key not defined or hidden in fields, view is never used, widget is never used, view has duplicate widgetName, widget field key duplicate
+### Improvement: popupBc widget is created with quick-fix, if no existing widget can be found
+### Improvement: Improved performance, when inspections are started for the whole project
+### Improvement: widget, view and screen names with whitespaces are supported
+### Fix: concurrency problems, when multiple ides are opened
+### Fix: "picklist bc to popup widget" inspection is now triggered only for fields with type "picklist"
+
+
 # We introduce [Tesler Helper 1.0](https://plugins.jetbrains.com/plugin/19523-tesler-helper) plugin for IntelliJ Idea!
 ## Navigation, autocompletion
 
