@@ -28,19 +28,19 @@
 ## Navigation, autocompletion
 
 ### .widget.json bc glutter icon, autocomplete, inspection, navigation to java code and quick-fix
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_ce8b177c-1ae1-47bf-a102-cf8157348e67" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_ce8b177c-1ae1-47bf-a102-cf8157348e67" width="700"></img>
 ### .widget.json fields key glutter icon, autocomplete, inspection, navigation to java dto and quick-fix
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_79923999-c7af-4fa6-a235-3a4294dbde2c" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_79923999-c7af-4fa6-a235-3a4294dbde2c" width="700"></img>
 ### bc enum  glutter icon or ctl-click navigation to usages in .widget.json files
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_5a2b86b5-52c8-43b4-ae61-0b3f9bb3b79c" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_5a2b86b5-52c8-43b4-ae61-0b3f9bb3b79c" width="700"></img>
 ### dto fields glutter icon navigation to usages in .widget.json files
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_84c2d50b-02a1-498d-8f5c-fa6bc78c80df" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_84c2d50b-02a1-498d-8f5c-fa6bc78c80df" width="700"></img>
 ### .widget.json ctl-click on name for navigation to usages in .view.json files
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_59dd3f31-b1a9-49d7-8166-55e2b7150342" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_59dd3f31-b1a9-49d7-8166-55e2b7150342" width="700"></img>
 ### .view.json glutter icon or ctl-click on wigdetName navigation to usages in widget.json files
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_d92fa9d4-df6b-4a37-89a0-bf4ef90ba4b9" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_d92fa9d4-df6b-4a37-89a0-bf4ef90ba4b9" width="700"></img>
 ### .screen.json glutter icon or ctl-click on viewName navigation to usages in view.json files
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_a77e23ee-e31d-415e-806d-1891588639a5" height="300"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_a77e23ee-e31d-415e-806d-1891588639a5" width="700"></img>
 
 ## Additional inspections
 ### .widget.json inspection for case, when non-hidden filed is added in fields tag, but not added to layout. quick-fix - auto add to layout
