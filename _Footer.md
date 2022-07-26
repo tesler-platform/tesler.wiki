@@ -3,7 +3,7 @@
 ## Key updates
 
 ### New view.json inlay widget information 
-<img src="https://plugins.jetbrains.com/files/19523/screenshot_e8a3f68f-73fe-4611-bf0f-fd0a30a2ac1e" height="200" width="700"></img>
+<img src="https://plugins.jetbrains.com/files/19523/screenshot_e8a3f68f-73fe-4611-bf0f-fd0a30a2ac1e" width="700"></img>
 ### New screen.json inlay view information
 <img src="https://plugins.jetbrains.com/files/19523/screenshot_40194e26-63f8-41bd-ac48-7d93f50f6957" height="300"></img>
 ### New sql widget bc , fields autocompletion, glutter icon, inspection and quick-fix
